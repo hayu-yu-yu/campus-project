@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="鍋編 AI：協助火鍋店經營社群、整理顧客好評、觀察競品與管理食材。">
+  <title>鍋編 AI｜火鍋店行銷與營運助手</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">鍋</div>
+        <div><strong>鍋編 AI</strong><small>RIVERFISH ASSISTANT</small></div>
+      </div>
+      <div class="store-switch">
+        <span class="store-dot"></span>
+        <div><strong>川魚堂 藥膳火鍋</strong><small>示範店家工作區</small></div>
+      </div>
+      <nav class="nav">
+        <span class="nav-label">工作總覽</span>
+        <button class="nav-link active" data-page="dashboard"><span>⌂</span> 營運總覽</button>
+        <span class="nav-label">AI 工作工具</span>
+        <button class="nav-link" data-page="marketing"><span>✎</span> AI 行銷小編 <i>核心</i></button>
+        <button class="nav-link" data-page="reviews"><span>☆</span> 好評變素材</button>
+        <button class="nav-link" data-page="competitors"><span>⌕</span> 競品情報觀察</button>
+        <button class="nav-link" data-page="ingredients"><span>♧</span> 食材與進貨管理</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="demo-note"><span class="pulse"></span><div><strong>展示模式</strong><small>目前使用模擬 AI 與示範資料</small></div></div>
+        <div class="profile"><div class="avatar">J</div><div><strong>Jason</strong><small>店長／管理者</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="開啟選單">☰</button>
+        <div><span class="eyebrow">RIVERFISH · AI ASSISTANT</span><h1 id="pageTitle">營運總覽</h1></div>
+        <div class="top-actions"><span class="today" id="todayText"></span><span class="demo-pill">DEMO 展示版</span></div>
+      </header>
+      <div class="content" id="pageContent"></div>
+      <footer>鍋編 AI · 川魚堂示範專案 <span>目前為模擬資料展示，非正式營運系統</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="data/demo-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/marketing.js"></script>
+  <script src="js/reviews.js"></script>
+  <script src="js/competitor.js"></script>
+  <script src="js/ingredients.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
